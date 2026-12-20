@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
